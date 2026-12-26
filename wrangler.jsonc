@@ -7,7 +7,7 @@
     {
       "binding": "DB",
       "database_name": "yuliestilos-db",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "85376050-dda1-4874-b839-593666c177b5",
       "migrations_dir": "migrations"
     }
   ]
