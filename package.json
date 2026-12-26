@@ -1,0 +1,32 @@
+{
+  "name": "yuliestilos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "cf:dev": "wrangler pages dev out --d1=DB",
+    "cf:deploy": "npm run build && wrangler pages deploy out --project-name=yuliestilos",
+    "db:migrate:local": "wrangler d1 migrations apply yuliestilos-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply yuliestilos-db --remote"
+  },
+  "dependencies": {
+    "framer-motion": "^12.6.3",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250514.0",
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.18",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.16.0"
+  }
+}

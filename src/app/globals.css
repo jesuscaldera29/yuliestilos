@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #FAF8F5;
+  --color-sand: #F2ECE3;
+  --color-charcoal: #1A1A1A;
+  --color-muted: #6B645C;
+  --color-terracotta: #C87D65;
+  --color-terracotta-dark: #B06750;
+  --color-gold: #D4AF37;
+  --color-border-soft: #E9E2D8;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    background-color: #FAF8F5;
+    color: #1A1A1A;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #FAF8F5;
+    color: #1A1A1A;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: #C87D65;
+    color: #FFFFFF;
+  }
+}
+
+/* Utilidad para ocultar scrollbar en chips móviles manteniendo scroll táctil */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
